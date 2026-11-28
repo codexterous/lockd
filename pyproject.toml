@@ -81,7 +81,7 @@ include = [
     "lib/*/CMakeLists.txt", "lib/*/include/**", "lib/*/source/**",
     "BENCHMARKING.md", "BUILDING.md", "COMPATIBILITY.md", "CONTRIBUTING.md", "DLL.md", "FREEBSD.md", "LICENSE.md",
     "PROTOCOL.md", "PYTHON.md", "RUNNING.md", "SECURITY.md", "TESTING.md", "USAGE.md", "WINDOWS.md",
-    "lib/pylockd/license.txt",
+    "lib/pylockd/license.txt", "lib/pylockd/pylockd.pyi",
     "lib/pylockd/tests/*.py", "utility/lockd_test/include/**",
     "utility/lockd_test/CMakeLists.txt", "utility/lockd_test/source/**",
     "utility/lockd_test/tests/**",

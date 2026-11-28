@@ -27,6 +27,8 @@ endif ()
 install(TARGETS pylockd RUNTIME_DEPENDENCY_SET pylockd_runtime_dependencies
         LIBRARY DESTINATION . COMPONENT python
         RUNTIME DESTINATION . COMPONENT python)
+# A stub package lets type checkers find the types for the standalone extension.
+install(FILES pylockd.pyi DESTINATION pylockd-stubs RENAME __init__.pyi COMPONENT python)
 if (SKBUILD AND CMAKE_SYSTEM_NAME STREQUAL "Linux")
     set(LOCKD_PYTHON_DEPENDENCY_LICENSE "" CACHE FILEPATH
             "License notice for dependencies bundled by auditwheel")
